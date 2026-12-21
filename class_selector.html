@@ -1,0 +1,15 @@
+<p class="demo">Paragraph 1</p>
+<p class="demo">Paragraph 2</p>
+<p class="demo">Paragraph 3</p>
+<p class="demo">Paragraph 4</p>
+<p class="demo">Paragraph 5</p>
+<p class="demo">Paragraph 6</p>
+<button onclick="highlight()">Highlight</button>
+
+<script>
+function highlight() {
+    let item = document.getElementsByClassName("demo");
+    for(let i=0;i<item.length;i++){
+    item[i].style.backgroundColor = "yellow";}    
+}
+</script>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Validation</title>
+
+    <style>
+        #error {
+            display: none;
+            color: red;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="changehere">Hello</h1>
+
+    <input id="inputpart" type="email" placeholder="Enter Email">
+
+    <button onclick="inputchgn()">Check Email</button>
+
+    <div id="error">Please enter a valid email address!</div>
+
+    <script>
+        function inputchgn() {
+            let a = document.getElementById("inputpart");
+            let b = document.getElementById("error");
+
+            let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (pattern.test(a.value)) {
+                document.getElementById("changehere").innerHTML = "Valid Email";
+                b.style.display = "none";
+            }
+            else {
+                document.getElementById("changehere").innerHTML = "Invalid Email";
+                b.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+<p id="demo">Hello</p>
+<button onclick="changeText()">click</button>
+<script>
+    function changeText(){
+        let para = document.getElementById("demo")// link paragraph using id 
+        console.log(para)
+        para.innerHTML= "New text changed"
+    }
+</script>

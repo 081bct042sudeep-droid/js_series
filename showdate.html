@@ -1,0 +1,27 @@
+    //My code 
+    <P id="demo">Click If you want to see current date</P>
+    <button onclick="showdate()">click</button>
+
+    <script>
+    function showdate(){
+        let para= document.getElementById("demo");
+        console.log(para);
+        para.innerHTML=Date();
+
+        }
+    </script>
+
+<!-- //shortcut
+<p id="demo">Hello</p>
+
+<button onclick="changeText()">
+    Click
+</button>
+
+<script>
+    function changeText(){
+        document.getElementById("demo").innerHTML=Date();
+    }
+</script>
+
+    -->

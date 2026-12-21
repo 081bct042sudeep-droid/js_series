@@ -1,1 +1,1 @@
-# js_series
+# JSseries

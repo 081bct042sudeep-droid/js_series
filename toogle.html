@@ -1,0 +1,13 @@
+<p id ="text">text is vissible </p>
+<button onclick="toggle()">Toggle</button>
+<script>
+    function toggle(){
+        let box = document.getElementById("text");
+        if (box.style.display=="none"){
+            box.style.display = "block";
+        }
+        else{
+            box.style.display="none"
+        }
+    }
+</script>

@@ -1,0 +1,57 @@
+    /// for single use id && for multiple use use class
+    
+    <p class="para-1">Paragraph 1</p>
+    <p class="para-1">Paragraph 2</p>
+
+    <p class="para-2">Paragraph 3</p>
+
+    <p id="para-3">Paragraph 4</p>
+    <p id="para-4">Paragraph 5</p>
+
+    <button onclick="class1function()">Class 1</button>
+    <button onclick="class2function()">Class 2</button>
+    <button onclick="Id1Function()">ID 1</button>
+    <button onclick="Id2Function()">ID 2</button>
+    <button onclick="TagFunction()">Tag</button>
+
+    <script>
+
+        function class1function() {
+            let items = document.getElementsByClassName("para-1");
+
+            for (let i = 0; i < items.length; i++) {
+                items[i].style.backgroundColor = "red";
+            }
+        }
+
+        function class2function() {
+            let items = document.getElementsByClassName("para-2");
+
+            for (let i = 0; i < items.length; i++) {
+                items[i].style.backgroundColor = "blue";
+            }
+        }
+
+        function Id1Function() {
+            let items = document.getElementById("para-3");
+
+            items.style.backgroundColor = "red";
+        }
+
+        function Id2Function() {
+            let items = document.getElementById("para-4");
+
+            items.style.backgroundColor = "green";
+        }
+
+        function TagFunction() {
+            let items = document.getElementsByTagName("p");
+
+            for (let i = 0; i < items.length; i++) {
+                items[i].style.backgroundColor = "red";
+            }
+        }
+
+    </script>
+
+

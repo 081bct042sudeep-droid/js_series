@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Addition</title>
+</head>
+<body>
+
+    <h1 id="result"></h1>
+
+    <input id="input-number-1" placeholder="number1" type="number">
+    <input id="input-number-2" placeholder="number2" type="number">
+
+    <button onclick="Number_sum()">Click</button>
+
+    <script>
+        function Number_sum() {
+            let a = document.getElementById("input-number-1");
+            let b = document.getElementById("input-number-2");
+
+            let num1 = Number(a.value);
+            let num2 = Number(b.value);
+
+            if (a.value === "" || b.value === "" || isNaN(num1) || isNaN(num2)) {
+                console.log("Invalid Input");
+                document.getElementById("result").innerHTML = "Invalid Input";
+            }
+            else {
+                let c = num1 + num2;
+
+                console.log(c);
+                document.getElementById("result").innerHTML = c;
+            }
+        }
+    </script>
+
+</body>
+</html>

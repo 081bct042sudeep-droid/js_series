@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV of Sudeep Joshi, Computer and Electronics Engineering student.">
+    <title>Sudeep Joshi</title>
+    <style>
+:root {
+    color-scheme: light;
+    --ink: #1d2927;
+    --muted: #5d6b69;
+    --accent: #1d6253;
+    --accent-dark: #143b35;
+    --paper: #ffffff;
+    --line: #dce5e2;
+    --wash: #f3f7f5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 42px 20px;
+    background: #e9efed;
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.cv-sheet {
+    width: min(920px, 100%);
+    margin: 0 auto;
+    padding: 58px 72px 32px;
+    background: var(--paper);
+    border-top: 5px solid var(--accent);
+    box-shadow: 0 18px 55px #17362d16;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 34px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--line);
+}
+
+.intro-copy { min-width: 0; }
+.eyebrow { margin: 0 0 8px; color: var(--accent); font-size: .73rem; font-weight: 700; letter-spacing: .16em; }
+h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.65rem); font-weight: 700; line-height: 1.08; }
+.headline { margin: 10px 0 17px; color: var(--muted); font-size: 1.05rem; }
+.contact-line { display: flex; flex-wrap: wrap; gap: 7px 20px; color: var(--muted); font-size: .88rem; font-style: normal; }
+.contact-line span { display: inline-flex; align-items: baseline; gap: 7px; }
+.contact-line i { color: var(--accent); font-size: .95rem; font-style: normal; }
+a { color: var(--accent-dark); text-decoration-color: #a9c6ba; text-underline-offset: 3px; }
+a:hover { color: #0d7961; }
+a:focus-visible, button:focus-visible { outline: 3px solid #8bbca9; outline-offset: 3px; }
+.profile-photo { flex: 0 0 156px; width: 156px; height: 156px; border-radius: 50%; object-fit: cover; object-position: center 24%; background: var(--wash); box-shadow: 0 0 0 1px var(--line); }
+
+.section { padding: 25px 0 23px; border-bottom: 1px solid var(--line); }
+.section h2 { margin: 0 0 15px; color: var(--accent-dark); font-size: .85rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+.section p { margin: 0; }
+.objective p { max-width: 710px; color: #394744; }
+.education-card { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 18px; background: var(--wash); border-left: 3px solid var(--accent); }
+.education-card h3 { margin: 0; font-size: 1rem; }
+.education-card div > p { margin-top: 3px; color: var(--muted); font-size: .93rem; }
+.education-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; color: var(--muted); font-size: .88rem; white-space: nowrap; }
+.education-meta span:first-child { color: var(--accent-dark); font-weight: 650; }
+ol, ul { margin: 0; padding-left: 22px; }
+li { padding-left: 3px; margin: 4px 0; }
+.skill-list { columns: 2; column-gap: 40px; }
+.skill-list li { break-inside: avoid; padding-left: 6px; }
+.skill-list li::marker { color: var(--accent); font-weight: 700; }
+.project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin: 0; }
+.project-card { min-width: 0; padding: 15px 16px; background: var(--wash); border: 1px solid #e7eeeb; border-radius: 5px; }
+.project-card dt { margin: 0 0 5px; font-size: .98rem; font-weight: 700; }
+.project-card dd { margin: 4px 0 0; color: var(--muted); font-size: .9rem; }
+.project-card dd a { font-weight: 650; text-decoration: none; }
+.project-card dd a:hover { text-decoration: underline; }
+.project-card dd strong { color: var(--ink); }
+.two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; }
+.two-columns .section { min-width: 0; }
+.plain-list { display: flex; flex-wrap: wrap; gap: 9px; padding: 0; list-style: none; }
+.plain-list li { margin: 0; padding: 5px 11px; border: 1px solid var(--line); border-radius: 20px; color: #40504b; font-size: .9rem; }
+.response { border-bottom: 0; }
+.form-note { margin: -7px 0 16px !important; color: var(--muted); font-size: .92rem; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 18px; }
+label { display: grid; gap: 5px; font-size: .88rem; font-weight: 650; }
+input, textarea { width: 100%; border: 1px solid #cbd8d2; border-radius: 4px; padding: 10px 11px; background: #fff; color: var(--ink); font: inherit; }
+input:focus, textarea:focus { border-color: var(--accent); outline: 2px solid #a9cabb; outline-offset: 1px; }
+textarea { resize: vertical; }
+.message-field { grid-column: 1 / -1; }
+button { margin-top: 14px; border: 0; border-radius: 4px; padding: 10px 19px; background: var(--accent-dark); color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
+button:hover { background: #205747; }
+footer { padding-top: 8px; color: var(--muted); font-size: .82rem; text-align: center; }
+footer p { margin: 0; }
+
+@media (max-width: 680px) {
+    body { padding: 0; background: var(--paper); }
+    .cv-sheet { padding: 28px 22px 24px; border-top-width: 4px; box-shadow: none; }
+    .intro { flex-direction: column-reverse; align-items: flex-start; gap: 17px; padding-bottom: 22px; }
+    .profile-photo { width: 122px; height: 122px; flex-basis: 122px; align-self: center; }
+    .intro-copy { width: 100%; }
+    .contact-line { flex-direction: column; gap: 5px; }
+    .section { padding: 21px 0 19px; }
+    .skill-list { columns: 1; }
+    .project-list { grid-template-columns: 1fr; }
+    .two-columns { grid-template-columns: 1fr; gap: 0; }
+    .form-grid { grid-template-columns: 1fr; }
+    .message-field { grid-column: auto; }
+}
+
+@media print {
+    body { padding: 0; background: #fff; }
+    .cv-sheet { width: 100%; padding: 24px 30px; border-top: 0; box-shadow: none; }
+    .response { display: none; }
+    .section, .project-card { break-inside: avoid; }
+    a { color: inherit; }
+}
+
+
+        /* Personal accent shared by the name and portrait frame. */
+        .name-mark { color: #143b35; letter-spacing: -0.045em; }
+        .profile-photo { border: 5px solid #ffffff; }
+    </style>
+</head>
+<body>
+    <main class="cv-sheet">
+        <header class="intro" id="top">
+            <div class="intro-copy">
+                <p class="eyebrow">COMPUTER &amp; ELECTRONICS ENGINEERING</p>
+                <h1 class="name-mark">Sudeep Joshi</h1>
+                <p class="headline">Engineering student | Kathmandu, Nepal</p>
+                <address class="contact-line">
+                    <span><i aria-hidden="true">&#9993;</i><a href="mailto:sudeep7212@gmail.com">sudeep7212@gmail.com</a></span>
+                    <span><i aria-hidden="true">&#9742;</i><a href="tel:+9779763470096">+977 9763470096</a></span>
+                    <span><i aria-hidden="true">&#9673;</i>Kathmandu, Nepal</span>
+                </address>
+            </div>
+            <img class="profile-photo" src="sudeep-joshi-profile.jpeg" alt="Profile photo of Sudeep Joshi">
+        </header>
+
+        <section class="section objective" aria-labelledby="objective-title">
+            <h2 id="objective-title">Profile</h2>
+            <p>I am a Computer and Electronics Engineering student interested in the connection between software and hardware. I am building my skills through coursework and hands-on projects, and hope to contribute to practical technology work while continuing to learn.</p>
+        </section>
+
+        <section class="section" aria-labelledby="education-title">
+            <h2 id="education-title">Education</h2>
+            <div class="education-card">
+                <div>
+                    <h3>Sagarmatha Engineering College</h3>
+                    <p>Computer and Electronics Engineering</p>
+                </div>
+                <p class="education-meta"><span>Bachelor</span><span>2081</span></p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="skills-title">
+            <h2 id="skills-title">Skills</h2>
+            <ol class="skill-list">
+                <li>HTML and semantic page structure</li>
+                <li>CSS and responsive layouts</li>
+                <li>JavaScript fundamentals</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>Cybersecurity fundamentals</li>
+                <li>Computer and electronics fundamentals</li>
+            </ol>
+        </section>
+
+        <section class="section" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <dl class="project-list">
+                <div class="project-card">
+                    <dt>Chaurpatti Gaupalika</dt>
+                    <dd>Project repository on GitHub.</dd>
+                    <dd><a href="https://github.com/081bct042sudeep-droid/Chaurpatti_Gaupalika" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">&#8599;</span></a></dd>
+                </div>
+                <div class="project-card">
+                    <dt>Sachetana</dt>
+                    <dd>Project repository on GitHub.</dd>
+                    <dd><a href="https://github.com/081bct042sudeep-droid/sachetana" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">&#8599;</span></a></dd>
+                </div>
+                <div class="project-card">
+                    <dt>JavaScript practice pages</dt>
+                    <dd>A set of small exercises covering selectors, counters, and interactive page updates.</dd>
+                    <dd><strong>Role:</strong> Student developer</dd>
+                </div>
+            </dl>
+        </section>
+
+        <div class="two-columns">
+            <section class="section" aria-labelledby="hobbies-title">
+                <h2 id="hobbies-title">Interests</h2>
+                <ul class="plain-list"><li>Hiking</li><li>Travelling</li></ul>
+            </section>
+            <section class="section" aria-labelledby="languages-title">
+                <h2 id="languages-title">Languages</h2>
+                <ul class="plain-list"><li>English</li><li>Nepali</li></ul>
+            </section>
+        </div>
+
+        <section class="section response" aria-labelledby="response-title">
+            <h2 id="response-title">Contact</h2>
+            <p class="form-note">For a question or opportunity, leave a message below.</p>
+            <form action="#" method="get">
+                <div class="form-grid">
+                    <label for="visitor-name">Name
+                        <input id="visitor-name" name="name" type="text" autocomplete="name" required>
+                    </label>
+                    <label for="visitor-email">Email
+                        <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+                    </label>
+                    <label for="visitor-phone">Phone number
+                        <input id="visitor-phone" name="phone" type="number" inputmode="tel">
+                    </label>
+                    <label class="message-field" for="visitor-message">Message
+                        <textarea id="visitor-message" name="message" rows="4" required></textarea>
+                    </label>
+                </div>
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+
+        <footer><p>Thank you for taking the time to read my CV.</p></footer>
+    </main>
+</body>
+</html>

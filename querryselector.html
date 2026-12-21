@@ -1,0 +1,35 @@
+<!-- //for first line changeonly
+<p class="item">Original Text 1</p>
+<p class="item">Original Text 2</p>
+<p class="item">Original Text 3</p>
+<p>Leave me alone</p>
+
+<button onclick="changeBtn()">Change All Text</button>
+
+<script>
+    function changeBtn(){
+        document.querySelector(".item").innerHTML="updated text"
+    }
+</script> -->
+
+// For all paragraph change where class is given
+
+
+<p class="item">Paragraph 1</p>
+<p class="item">Paragraph 2</p>
+<p class="item">Paragraph 3</p>
+<p>Leave me alone</p>
+
+<button onclick="changeAll()">Change All Text</button>
+
+<script>
+    function changeAll() {
+        let elements = document.querySelectorAll(".item");
+
+        elements.forEach(function(element) {
+            element.innerHTML = "Updated Text";
+        });
+    }
+</script>
+
+

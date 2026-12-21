@@ -1,0 +1,53 @@
+<!-- 
+    <h1 id="change-here">Hello</h1>
+
+    <input id="input-part" placeholder="name">
+
+    <button onclick="inputchnfn()">Change Input</button>
+
+    <script>
+        function inputchnfn() {
+            let a = document.getElementById("input-part");
+
+            console.log(a.value);
+            document.getElementById("change-here").innerHTML=a.value
+        }
+    </script> -->
+
+//change length is greater or equal to 8
+
+
+    
+
+
+    <h1 id="change-here">Hello</h1>
+
+    <input id="input-part" placeholder="name">
+
+    <button onclick="inputchnfn()">Change Input</button>
+
+    <div id="error">Must be at least 8 characters</div>
+    <style>
+        #error {
+            display: none;
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+
+    <script>
+        function inputchnfn() {
+            let a = document.getElementById("input-part");
+            let b = document.getElementById("error");
+
+            console.log(a.value);
+
+            if (a.value.length >= 8) {
+                document.getElementById("change-here").innerHTML = a.value;
+                b.style.display = "none";
+            } else {
+                b.style.display = "block";
+            }
+        }
+    </script>
+
